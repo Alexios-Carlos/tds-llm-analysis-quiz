@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+playwright/.local-browsers/
+node_modules/
+.env

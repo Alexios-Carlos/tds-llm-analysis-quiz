@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+playwright
+httpx
+pydantic
+pdfplumber
+pandas
+beautifulsoup4
+python-magic
+watchdog
